@@ -5,7 +5,7 @@ env: flex
 entrypoint: npm run start
 
 # Setting up project ID explicitly (optional, but good for context)
-# project_id: promptwar-warmup1
+# project_id: optimum-attic-374309
 
 automatic_scaling:
   min_num_instances: 1
